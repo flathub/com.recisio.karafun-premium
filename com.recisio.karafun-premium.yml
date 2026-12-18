@@ -26,8 +26,8 @@ modules:
       - install -Dm644 main/resources/karafun-premium-512.png /app/share/icons/hicolor/512x512/apps/com.recisio.karafun-premium.png
     sources:
       - type: archive
-        url: https://rec-eu.s3.amazonaws.com/KaraFun-linux-x64-3.14.0.157.zip
-        sha256: 9fffcbf95e850cf042ba3efc2f9a3d1eb9a37526cab4bf1fc4fcaaa7ac1ef452
+        url: https://rec-eu.s3.amazonaws.com/KaraFun-linux-x64-3.15.0.164.zip
+        sha256: 8155d64fa5d61506d313b1e29dd58dae4bade91db2a8857b0dbf55b993a20b11
         dest: main
         only-arches: [x86_64]
       - type: script
