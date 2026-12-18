@@ -20,6 +20,8 @@ modules:
       - cp -a main /app/main
       - install -Dm755 karafun.sh /app/bin/karafun
       - install -Dm644 main/resources/com.recisio.karafun-premium.desktop -t /app/share/applications
+      # Drop empty localized tags shipped upstream (appstream tag-empty)
+      - sed -i -E '/<(name|summary) xml:lang="[^"]+"><\/\1>/d' main/resources/com.recisio.karafun-premium.metainfo.xml
       - install -Dm644 main/resources/com.recisio.karafun-premium.metainfo.xml -t /app/share/metainfo
       - install -Dm644 main/resources/karafun-premium-128.png /app/share/icons/hicolor/128x128/apps/com.recisio.karafun-premium.png
       - install -Dm644 main/resources/karafun-premium-256.png /app/share/icons/hicolor/256x256/apps/com.recisio.karafun-premium.png
